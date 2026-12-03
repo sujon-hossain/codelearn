@@ -10,7 +10,7 @@ import time
 import streamlit as st
 
 st.set_page_config(
-    page_title="TraceMind · Code Practice",
+    page_title="CodeLearn · Code Practice",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -23,9 +23,9 @@ BASE_MODEL_ID = "Qwen/Qwen2.5-Coder-1.5B-Instruct"
 
 PROVIDERS = {
     "My Trained Model (Local HF)": {
-        "default_model": "./sujonaiml/codelearn",
+        "default_model": "sujonaiml/codelearn",
         "env_key": "",
-        "placeholder": "./sujonaiml/codelearn",
+        "placeholder": "sujonaiml/codelearn",
     },
     "Local Ollama": {
         "default_model": "qwen2.5-coder:7b",
