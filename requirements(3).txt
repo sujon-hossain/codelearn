@@ -1,8 +1,7 @@
 streamlit
 torch
-torchvision
-numpy
-pandas
-Pillow
-scikit-learn
-matplotlib
+transformers
+peft
+accelerate
+safetensors
+anthropic
