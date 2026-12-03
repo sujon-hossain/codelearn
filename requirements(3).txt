@@ -4,4 +4,4 @@ transformers
 peft
 accelerate
 safetensors
-anthropic
+huggingface_hub
