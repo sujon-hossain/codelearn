@@ -23,9 +23,9 @@ BASE_MODEL_ID = "Qwen/Qwen2.5-Coder-1.5B-Instruct"
 
 PROVIDERS = {
     "My Trained Model (Local HF)": {
-        "default_model": "./my-trained-model",
+        "default_model": "./sujonaiml/codelearn",
         "env_key": "",
-        "placeholder": "./my-trained-model or username/repo-name",
+        "placeholder": "./sujonaiml/codelearn",
     },
     "Local Ollama": {
         "default_model": "qwen2.5-coder:7b",
